@@ -6,6 +6,5 @@ To navigate through the maze, the robot uses the right-hand rule (right wall-fol
 <img width="795" height="700" alt="image" src="https://github.com/user-attachments/assets/038b6253-ca34-4a6c-b3a0-998fe14101b1" />
 
 ## Tools Used
-
 [![Webots](https://img.shields.io/badge/Webots-Simulator-blue)](https://cyberbotics.com/)
 [![Python](https://img.shields.io/badge/Python-3.x-yellow?logo=python)](https://www.python.org/)
